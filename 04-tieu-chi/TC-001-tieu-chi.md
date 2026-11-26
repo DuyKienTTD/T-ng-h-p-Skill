@@ -10,10 +10,11 @@ Liên quan: [T-006](../02-tasks/T-006-duyet-danh-muc.md) · [MAU-001](../05-mau/
 ## Chấm điểm (mỗi mục 0–3)
 | Mục | 0 | 3 |
 |---|---|---|
-| Hữu ích cho việc của chủ dự án | Không liên quan | Dùng ngay cho marketing / Hosting / Zalo CSKH / văn phòng |
+| Ứng dụng thực tế | Chỉ lý thuyết | Có việc cụ thể dùng ngay, có ví dụ |
+| Tương thích đa nền tảng | Chỉ một nền tảng, khó chuyển | Chạy nguyên bản hoặc chuyển dễ sang ≥3 nền tảng |
 | Chất lượng hướng dẫn | Sơ sài | Rõ quy trình, có ví dụ, có đầu ra cụ thể |
 | Dễ cài | Phải tự đóng gói | Có file cài sẵn cho claude.ai / lệnh cài một dòng |
 | Còn bảo trì | >12 tháng không cập nhật | Cập nhật trong 3 tháng |
 | Độ tin cậy nguồn | Ẩn danh, ít người dùng | Tổ chức chính thức hoặc cộng đồng lớn |
 
-**Duyệt** khi đạt đủ điều kiện bắt buộc và tổng ≥ 10/15. 7–9: "dùng khi cần". < 7: loại.
+**Duyệt** khi đạt đủ điều kiện bắt buộc và tổng ≥ 12/18. 8–11: "dùng khi cần". < 8: loại.

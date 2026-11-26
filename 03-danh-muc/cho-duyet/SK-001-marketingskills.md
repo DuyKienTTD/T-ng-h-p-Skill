@@ -31,4 +31,4 @@ Link từng skill: `https://github.com/coreyhaines31/marketingskills/tree/main/s
 Claude, 26/11/2026
 
 ## Đánh giá (Claude điền)
-Sơ bộ: đạt điều kiện bắt buộc; dự kiến 13/15 (hữu ích 2–3, hướng dẫn 3, dễ cài 3, bảo trì 3, tin cậy 2–3). Chốt sau T-004.
+Sơ bộ: đạt điều kiện bắt buộc. Chốt điểm theo TC-001 (thang 18) sau khi T-004 điền phần ứng dụng và tương thích.

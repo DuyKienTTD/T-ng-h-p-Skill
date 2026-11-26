@@ -2,13 +2,17 @@
 
 Liên quan: [IDX-000](../README.md) · [KH-002](KH-002-ma-tran-task.md) · [QD-001](../00-dieu-phoi/QD-001-phan-cong.md) · [TC-001](../04-tieu-chi/TC-001-tieu-chi.md)
 
-## Mục tiêu
-Có một danh mục skill **đã kiểm chứng**, phân loại theo mục đích, kèm "bộ cài khuyến nghị" cho từng việc của chủ dự án (marketing, Hosting, chăm sóc khách hàng Zalo, kinh doanh vật liệu nội–ngoại thất/xây dựng).
+## Mục tiêu (chủ dự án chốt 26/11/2026)
+Tìm hiểu các skill hữu ích, với 3 câu hỏi cho mỗi skill:
+1. **Làm được gì** — công dụng.
+2. **Ứng dụng thực tế** — dùng vào việc cụ thể nào, ví dụ minh họa.
+3. **Tương thích với AI nào** — Claude (claude.ai / Claude Code), ChatGPT (skills / GPTs / Codex), Gemini (Gems / Gemini CLI)…, và mức độ: chạy nguyên bản / chuyển đổi được / không dùng được.
 
-## Phạm vi (giả định ban đầu — chờ chủ dự án xác nhận)
-- Skill dạng SKILL.md cho Claude (claude.ai, Claude Code) — ưu tiên số 1.
-- Skill/agent tương đương cho ChatGPT (skills, GPTs, Codex) và Gemini (Gems) — ghi nhận nếu hữu ích.
-- Chỉ nguồn có giấy phép rõ ràng, mã công khai đọc được.
+Kết quả: danh mục đã kiểm chứng + bảng tương thích; bộ cài khuyến nghị là phần phụ.
+
+## Phạm vi
+- Mọi nền tảng AI phổ biến, không ưu tiên riêng nền tảng nào.
+- Chỉ nguồn có giấy phép rõ ràng, nội dung công khai đọc được.
 
 ## Lộ trình
 

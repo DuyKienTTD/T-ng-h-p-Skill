@@ -17,8 +17,18 @@ Liên quan: <task tạo phiếu> · TC-001 · DM-000
 - Cần code execution / kết nối / API key?:
 - Rủi ro bảo mật thấy được:
 
+## Tương thích
+| Nền tảng | Mức độ (Nguyên bản / Chuyển đổi được / Không) | Cách dùng hoặc cách chuyển | Nguồn kiểm chứng |
+|---|---|---|---|
+| Claude.ai | | | |
+| Claude Code | | | |
+| ChatGPT (skills/GPTs) | | | |
+| Codex | | | |
+| Gemini (Gems) | | | |
+| Gemini CLI | | | |
+
 ## Danh sách skill
-| Tên | Công dụng (1 câu) | Link SKILL.md |
+| Tên | Công dụng (1 câu) | Ứng dụng thực tế (ví dụ cụ thể) | Link SKILL.md |
 
 ## Người lập & ngày kiểm tra
 
