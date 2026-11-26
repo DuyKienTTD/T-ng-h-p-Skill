@@ -8,4 +8,21 @@ Liên quan: [KH-002](../01-ke-hoach/KH-002-ma-tran-task.md) · [T-002](T-002-lie
 - Xong khi: mọi nguồn trong danh sách lọc có phiếu; báo cáo theo MAU-002.
 
 ## Danh sách đã lọc
-(Claude điền sau khi nhận T-002)
+Claude lọc ngày 26/11/2026 từ kết quả T-002 (thứ tự ưu tiên):
+
+| Phiếu | Repo |
+|---|---|
+| SK-003 | phuryn/pm-skills |
+| SK-004 | obra/superpowers |
+| SK-005 | googleworkspace/cli |
+| SK-006 | google/skills |
+| SK-007 | vercel-labs/agent-skills + vercel-labs/skills |
+| SK-008 | cloudflare/security-audit-skill |
+| SK-009 | OthmanAdi/planning-with-files |
+| SK-010 | mattpocock/skills |
+| SK-011 | JimLiu/baoyu-skills |
+| SK-012 | emilkowalski/skills |
+| SK-013 | mvanhorn/last30days-skill |
+| SK-014 | obsidianmd/obsidian-skills |
+
+Ghi chú: kho lớn (google/skills 226, googleworkspace/cli 95) không cần mô tả từng skill — chia nhóm và nêu 5–10 skill tiêu biểu. Không chạy script trong repo.
