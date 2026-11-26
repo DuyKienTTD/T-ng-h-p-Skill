@@ -7,3 +7,6 @@ Liên quan: [KH-002](../01-ke-hoach/KH-002-ma-tran-task.md) · [QD-001](../00-di
 - Cách gỡ: chủ dự án cài/cấp quyền ứng dụng GitHub của Claude cho tài khoản DuyKienTTD (kết nối lại GitHub trong phần cài đặt Connectors của claude.ai, chọn repo này).
 - Xong khi: Claude đẩy được commit khung dự án lên nhánh `main`.
 - Trong lúc chờ: bản khung lưu ở Claude Project "Tổng hợp Skill"; ChatGPT có thể commit thay nếu chủ dự án yêu cầu.
+
+## Kết quả
+- 26/11/2026: chủ dự án kết nối lại GitHub bằng DuyKienTTD; Claude đã đẩy khung lên nhánh `main`. Xong.

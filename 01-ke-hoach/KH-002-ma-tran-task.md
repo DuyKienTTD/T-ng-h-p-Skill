@@ -4,7 +4,7 @@ Liên quan: [KH-001](KH-001-ke-hoach.md) · [CV-001](../00-dieu-phoi/CV-001-agen
 
 | ID | Task | Ứng viên #1 | Ứng viên #2 | Phụ thuộc | Trạng thái |
 |---|---|---|---|---|---|
-| [T-001](../02-tasks/T-001-quyen-git.md) | Thiết lập kho & quyền Git cho Claude | Claude | Chủ dự án | — | Bị chặn: chờ quyền Git |
+| [T-001](../02-tasks/T-001-quyen-git.md) | Thiết lập kho & quyền Git cho Claude | Claude | Chủ dự án | — | Xong (26/11) |
 | [T-002](../02-tasks/T-002-liet-ke-nguon.md) | Liệt kê ứng viên nguồn skill | Gemini | ChatGPT | — | Chưa làm |
 | [T-003](../02-tasks/T-003-anthropic-skills.md) | Nghiên cứu kho skill chính thức của Anthropic | ChatGPT | Claude | — | Chưa làm |
 | [T-004](../02-tasks/T-004-marketingskills.md) | Phân loại 53 skill marketingskills theo nhu cầu chủ dự án | ChatGPT | Claude | SK-001 | Chưa làm |
