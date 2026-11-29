@@ -18,6 +18,7 @@ Làm: cài agent-desktop, thêm khối MCP vào cấu hình Claude Desktop, ki�
 2. **Cài đặt:** `npm install -g agent-desktop`, rồi chạy `agent-desktop status` và `agent-desktop --version`. Ghi lại toàn bộ kết quả.
 3. **Lấy đường dẫn tuyệt đối** của lệnh: `(Get-Command agent-desktop).Source`. Thường là `C:\Users\<user>\AppData\Roaming\npm\agent-desktop.cmd`.
 4. **Tìm file cấu hình Claude Desktop**, theo thứ tự:
+   - **Đã xác định trên máy này (29/11):** `C:\Users\thanh\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\claude_desktop_config.json` (file đã có nội dung, ~6 KB — bắt buộc gộp, không ghi đè).
    - `%APPDATA%\Claude\claude_desktop_config.json`
    - Nếu Claude cài từ Microsoft Store: `%LOCALAPPDATA%\Packages\Claude_*\LocalCache\Roaming\Claude\claude_desktop_config.json`
    - Không thấy file nào: **không tự tạo thư mục**. Dừng và nhờ chủ dự án mở Claude Desktop → Settings → Developer → **Edit Config** (nút này tạo file và mở đúng thư mục ứng dụng đang đọc), rồi dùng đường dẫn chủ dự án báo lại.
