@@ -28,3 +28,8 @@ Khối đã ghi:
 ~~~
 
 **Chủ dự án thoát hẳn Claude Desktop, kể cả biểu tượng ở khay hệ thống, rồi mở lại.** Sau đó Claude xác nhận trạng thái MCP và thử desktop_snapshot trên Notepad.
+
+## Claude xác nhận cuối (29/11/2026)
+[T-009] **Xong**
+- MCP `agent-desktop` 1.3.1 hiện trong phiên Claude Desktop với đủ công cụ `desktop_*`. `desktop_status`: Windows, quyền trợ năng `granted`.
+- `desktop_launch notepad` rồi `desktop_snapshot` (interactive_only): trả về cây trợ năng đầy đủ của cửa sổ Notepad, 31 phần tử có ref (ô soạn thảo, thanh tab, menu File/Edit/View, nút tiêu đề). Không thao tác gì thêm lên ứng dụng.
