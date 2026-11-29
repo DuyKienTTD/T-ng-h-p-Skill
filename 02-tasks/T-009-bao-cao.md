@@ -1,20 +1,22 @@
 # T-009 · Báo cáo thực thi
 
-[T-009] Bị chặn tại bước cấu hình
-- Kết quả: agent-desktop đã cài và kiểm tra độc lập trên LAPTOP-T23LIPT0.
-- Chưa làm được: hai vị trí dự kiến đều thiếu claude_desktop_config.json và thư mục %APPDATA%\Claude chưa tồn tại.
-- Cần Claude/chủ dự án quyết định: xác nhận đường dẫn cấu hình thực tế hoặc chuẩn bị thư mục %APPDATA%\Claude theo đặc tả.
+[T-009] Đang làm · Chờ Claude xác nhận
+- Kết quả: agent-desktop đã được cài, cấu hình và kiểm tra khởi động độc lập trên LAPTOP-T23LIPT0.
+- Chưa làm được: xác nhận từ phiên Claude Desktop sau khi chủ dự án mở lại ứng dụng.
+- Cần Claude kiểm tra: MCP hiện đang chạy và gọi được desktop_snapshot trên Notepad sau khi mở lại ứng dụng.
 
 ## Kết quả
 
 - Windows 10.0.26200.0 · Node v26.3.0 · npm 11.16.0 · agent-desktop 1.3.1.
-- npm cài thành công và báo cảnh báo allow-scripts cho postinstall. Lệnh status trả ok=true, platform=windows, accessibility=granted, automation=not_required, screen_recording=not_required.
-- CLI PowerShell phân giải tới C:\Users\thanh\AppData\Roaming\npm\agent-desktop.ps1. Shim cho cmd là C:\Users\thanh\AppData\Roaming\npm\agent-desktop.cmd.
-- Smoke test cmd /c agent-desktop.cmd mcp giữ tiến trình sống 5 giây, stdout/stderr rỗng, sau đó dừng cây tiến trình thử. Không gửi yêu cầu MCP.
-- Cấu hình đã sửa và bản sao lưu: chưa có. Đã kiểm tra %APPDATA%\Claude\claude_desktop_config.json và %LOCALAPPDATA%\Packages\Claude_pzs8sxrjxfjjc\LocalCache\Roaming\Claude\claude_desktop_config.json.
-- KH-002 giữ trạng thái Đang làm, chờ cấu hình và Claude kiểm tra cuối.
+- npm cài thành công và báo cảnh báo allow-scripts cho postinstall. Lệnh status trả ok=true, platform=windows, accessibility=granted, automation=not_required và screen_recording=not_required.
+- Đã sao lưu nguyên byte trước khi ghi cấu hình.
+- Cấu hình: `C:\Users\thanh\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\claude_desktop_config.json`
+- Bản sao lưu: `C:\Users\thanh\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\claude_desktop_config.backup-20261129-1618.json`
+- Đã kiểm tra cấu hình UTF-8 không BOM bằng Python và PowerShell. Đối chiếu với bản sao lưu xác nhận chỉ thêm hoặc cập nhật mcpServers.agent-desktop. Tệp trước khi sửa có 0 MCP server khác.
+- Đã chạy lệnh theo cấu hình trong 5 giây. Tiến trình còn chạy, stdout và stderr đều rỗng. Đã dừng cây tiến trình thử.
+- KH-002 giữ trạng thái Đang làm trong lúc chờ lần kiểm tra cuối.
 
-Khối dự kiến, chưa được ghi:
+Khối đã ghi:
 
 ~~~json
 {
@@ -25,4 +27,4 @@ Khối dự kiến, chưa được ghi:
 }
 ~~~
 
-Sau khi cấu hình được ghi và kiểm tra, chủ dự án thoát hẳn Claude Desktop, kể cả biểu tượng ở khay hệ thống, rồi mở lại để Claude xác nhận MCP và thử desktop_snapshot trên Notepad.
+**Chủ dự án thoát hẳn Claude Desktop, kể cả biểu tượng ở khay hệ thống, rồi mở lại.** Sau đó Claude xác nhận trạng thái MCP và thử desktop_snapshot trên Notepad.
