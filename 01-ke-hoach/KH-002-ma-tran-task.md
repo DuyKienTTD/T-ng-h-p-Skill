@@ -12,3 +12,4 @@ Liên quan: [KH-001](KH-001-ke-hoach.md) · [CV-001](../00-dieu-phoi/CV-001-agen
 | [T-006](../02-tasks/T-006-duyet-danh-muc.md) | Duyệt & lập danh mục DM-000 bản 1 | Claude | — | T-003, T-004, T-005 | Chưa làm |
 | [T-007](../02-tasks/T-007-bo-cai.md) | Bộ cài khuyến nghị theo mục đích | Claude | ChatGPT (soạn nháp) | T-006 | Chưa làm |
 | [T-008](../02-tasks/T-008-tim-bo-sung.md) | Tìm bổ sung nguồn skill chăm sóc khách hàng/chatbot và vận hành server/hosting | Gemini | ChatGPT | — | Chưa làm |
+| [T-009](../02-tasks/T-009-agent-desktop-mcp.md) | Cài agent-desktop & nối vào Claude Desktop (MCP) | Codex | Chủ dự án | — | Chưa làm |
