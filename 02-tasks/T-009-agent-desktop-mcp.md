@@ -20,7 +20,7 @@ Làm: cài agent-desktop, thêm khối MCP vào cấu hình Claude Desktop, ki�
 4. **Tìm file cấu hình Claude Desktop**, theo thứ tự:
    - `%APPDATA%\Claude\claude_desktop_config.json`
    - Nếu Claude cài từ Microsoft Store: `%LOCALAPPDATA%\Packages\Claude_*\LocalCache\Roaming\Claude\claude_desktop_config.json`
-   - Không thấy file nào: tạo mới ở đường dẫn đầu tiên (thư mục `%APPDATA%\Claude` phải tồn tại sẵn; nếu thư mục cũng không có thì dừng và báo).
+   - Không thấy file nào: **không tự tạo thư mục**. Dừng và nhờ chủ dự án mở Claude Desktop → Settings → Developer → **Edit Config** (nút này tạo file và mở đúng thư mục ứng dụng đang đọc), rồi dùng đường dẫn chủ dự án báo lại.
 5. **Sao lưu** trước khi sửa: chép file thành `claude_desktop_config.backup-YYYYMMDD-HHmm.json` cùng thư mục.
 6. **Gộp cấu hình (không ghi đè):** đọc JSON, giữ nguyên mọi khóa đang có, chỉ thêm hoặc cập nhật `mcpServers."agent-desktop"`:
    ```json
