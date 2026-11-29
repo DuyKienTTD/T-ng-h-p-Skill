@@ -13,4 +13,4 @@ Liên quan: [KH-001](KH-001-ke-hoach.md) · [CV-001](../00-dieu-phoi/CV-001-agen
 | [T-007](../02-tasks/T-007-bo-cai.md) | Bộ cài khuyến nghị theo mục đích | Claude | ChatGPT (soạn nháp) | T-006 | Chưa làm |
 | [T-008](../02-tasks/T-008-tim-bo-sung.md) | Tìm bổ sung nguồn skill chăm sóc khách hàng/chatbot và vận hành server/hosting | Gemini | ChatGPT | — | Chưa làm |
 | [T-009](../02-tasks/T-009-agent-desktop-mcp.md) | Cài agent-desktop & nối vào Claude Desktop (MCP) | Codex | Chủ dự án | — | Xong (29/11), Claude đã xác nhận |
-| [T-010](../02-tasks/T-010-agent-desktop-codex.md) | Cài skill agent-desktop cho Codex | Codex | Chủ dự án | T-009 | Đang làm |
+| [T-010](../02-tasks/T-010-agent-desktop-codex.md) | Cài skill agent-desktop cho Codex | Codex | Chủ dự án | T-009 | Chờ Claude xác nhận |
