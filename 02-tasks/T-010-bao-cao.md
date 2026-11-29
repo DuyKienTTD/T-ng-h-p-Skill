@@ -12,3 +12,9 @@
 - Vị trí: %USERPROFILE%\.codex\skills\agent-desktop và %USERPROFILE%\.codex\skills\agent-desktop-windows.
 - Kiểm tra chỉ đọc trên máy bằng CLI: agent-desktop status báo ok và accessibility=granted.
 - Lệnh snapshot: agent-desktop snapshot --app Notepad --window-id <cửa sổ thử> -i. Kết quả 25 phần tử có ref. Đã giới hạn vào cửa sổ Notepad mới mở cho ca thử; không click/type.
+
+## Claude xác nhận cuối (29/11/2026)
+[T-010] **Xong**
+- Đã đọc báo cáo và diff: chỉ đổi KH-002 và thêm báo cáo, đúng phạm vi.
+- Cách cài khác spec (skill-installer của Codex thay `npx skills add`) được chấp nhận: cài cố định từ commit e3d65c2 mà Claude đã đọc, nên đúng nội dung đã duyệt.
+- Kiểm tra chỉ đọc đạt (status granted, snapshot 25 phần tử, giới hạn vào cửa sổ thử, không ghi tên tab). Claude không truy cập được `~\.codex` để tự xem thư mục skill; xác nhận dựa trên kết quả `skills/list` Codex báo.
